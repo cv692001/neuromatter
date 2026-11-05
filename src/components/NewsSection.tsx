@@ -49,6 +49,13 @@ const blogPosts = [
       "What happens in the brain before a customer clicks, feels, or buys? Explore the 5 best neuromarketing methods and tools used to uncover consumer responses.",
     href: "/best-neuromarketing-methods-and-tools",
   },
+  {
+    title:
+      "Top 5 Best Conversion Rate Optimization Agencies in India for Beauty Brands (2026)",
+    excerpt:
+      "Explore the top 5 best conversion rate optimization agencies in India for beauty brands. Compare CRO expertise, strategies, and services to boost conversions.",
+    href: "/best-cro-agencies-india-beauty-brands",
+  },
 ];
 
 // Other news articles

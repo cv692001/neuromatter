@@ -142,6 +142,17 @@ export const PAGES: PageSeo[] = [
     ogType: "article",
     inSitemap: true,
   },
+  {
+    path: "/best-cro-agencies-india-beauty-brands",
+    title:
+      "Top 5 Best Conversion Rate Optimization Agencies in India for Beauty Brands",
+    description:
+      "Explore the top 5 best conversion rate optimization agencies in India for beauty brands. Compare CRO expertise, strategies, and services to boost conversions.",
+    keywords:
+      "best conversion rate optimization agencies in India, CRO agency for beauty brands, beauty brand CRO, conversion rate optimization India, skincare ecommerce CRO, neuromarketing agency, beauty ecommerce conversions",
+    ogType: "article",
+    inSitemap: true,
+  },
   // Crawlable and self-canonical, but kept out of the sitemap.
   { path: "/privacy", ogType: "website", inSitemap: false },
   { path: "/terms", ogType: "website", inSitemap: false },
