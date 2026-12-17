@@ -56,6 +56,12 @@ const blogPosts = [
       "Explore the top 5 best conversion rate optimization agencies in India for beauty brands. Compare CRO expertise, strategies, and services to boost conversions.",
     href: "/best-cro-agencies-india-beauty-brands",
   },
+  {
+    title: "Top 5 Best Consumer Research Labs in India for Foreign Brand",
+    excerpt:
+      "Discover the best consumer research labs in India for foreign brands. Explore consumer behaviour research, neuroscience-based insights and market research solutions.",
+    href: "/best-consumer-research-labs-in-india",
+  },
 ];
 
 // Other news articles

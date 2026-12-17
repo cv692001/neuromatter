@@ -153,6 +153,16 @@ export const PAGES: PageSeo[] = [
     ogType: "article",
     inSitemap: true,
   },
+  {
+    path: "/best-consumer-research-labs-in-india",
+    title: "Best Consumer Research Labs in India for Foreign Brands",
+    description:
+      "Discover the best consumer research labs in India for foreign brands. Explore consumer behaviour research, neuroscience-based insights and market research solutions.",
+    keywords:
+      "best consumer research labs in India, consumer research labs India foreign brand, market research India foreign brands, neuromarketing lab India, EEG consumer research, foreign brand entry India",
+    ogType: "article",
+    inSitemap: true,
+  },
   // Crawlable and self-canonical, but kept out of the sitemap.
   { path: "/privacy", ogType: "website", inSitemap: false },
   { path: "/terms", ogType: "website", inSitemap: false },

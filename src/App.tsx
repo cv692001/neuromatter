@@ -11,6 +11,7 @@ import AboutPage from "./pages/AboutPage";
 import BestNeuromarketingAgencyPage from "./pages/BestNeuromarketingAgencyPage";
 import BestCROAgencyPage from "./pages/BestCROAgencyPage";
 import BestCROBeautyPage from "./pages/BestCROBeautyPage";
+import BestConsumerResearchLabsPage from "./pages/BestConsumerResearchLabsPage";
 import CROStrategyPage from "./pages/CROStrategyPage";
 import MetaAdsROASPage from "./pages/MetaAdsROASPage";
 import NeuromarketingMethodsPage from "./pages/NeuromarketingMethodsPage";
@@ -55,6 +56,10 @@ const App = () => (
           <Route
             path="/best-cro-agencies-india-beauty-brands"
             element={<BestCROBeautyPage />}
+          />
+          <Route
+            path="/best-consumer-research-labs-in-india"
+            element={<BestConsumerResearchLabsPage />}
           />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/terms" element={<TermsPage />} />
