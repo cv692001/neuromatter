@@ -163,6 +163,17 @@ export const PAGES: PageSeo[] = [
     ogType: "article",
     inSitemap: true,
   },
+  {
+    path: "/top-5-neuromarketing-agencies-india",
+    title:
+      "Top 5 Neuromarketing Agencies in India | How Brands Learn What Customers Respond To",
+    description:
+      "Compare the top 5 neuromarketing agencies in India: Neuromatter, Xshesh, Neurosensum, Ipsos and Nielsen. See what each does best and which fits your brand.",
+    keywords:
+      "top neuromarketing agencies in India, neuromarketing labs India, EEG neuromarketing, consumer neuroscience India, neuromarketing companies, Neuromatter, Xshesh, Neurosensum, Ipsos neuroscience, Nielsen consumer neuroscience",
+    ogType: "article",
+    inSitemap: true,
+  },
   // Crawlable and self-canonical, but kept out of the sitemap.
   { path: "/privacy", ogType: "website", inSitemap: false },
   { path: "/terms", ogType: "website", inSitemap: false },

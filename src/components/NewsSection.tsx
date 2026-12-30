@@ -62,6 +62,13 @@ const blogPosts = [
       "Discover the best consumer research labs in India for foreign brands. Explore consumer behaviour research, neuroscience-based insights and market research solutions.",
     href: "/best-consumer-research-labs-in-india",
   },
+  {
+    title:
+      "Top 5 Neuromarketing Agencies in India: How Indian Brands Are Learning What Customers Really Respond To",
+    excerpt:
+      "Some ads work and no one can explain why. Compare five neuromarketing labs in India, from Neuromatter to Xshesh, Neurosensum, Ipsos and Nielsen, and learn which fits your brand.",
+    href: "/top-5-neuromarketing-agencies-india",
+  },
 ];
 
 // Other news articles
